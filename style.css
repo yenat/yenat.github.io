@@ -45,6 +45,7 @@ figure img{display:block;width:100%;height:auto}
 .about>*{min-width:0}
 .about .copy{display:grid;gap:16px}
 .about p{margin:0}
+@media (min-width:861px){.about{align-items:stretch}.about figure,.about figure img{height:100%}.about figure img{object-fit:cover;object-position:40% center}}
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 32px}
 .skills p{margin:4px 0 0;font-size:.93rem}
 .talks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
