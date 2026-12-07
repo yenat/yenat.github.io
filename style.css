@@ -185,19 +185,9 @@ main{min-height:62vh}
 @media (max-width:860px){.teasers,.tiles.three{grid-template-columns:minmax(0,1fr)}.sect{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:540px){.tiles{grid-template-columns:minmax(0,1fr)}}
 /* Ventures page */
-.vfeat{align-items:center;padding-top:12px;border-top:2px solid var(--fg)}
+.vfeat{grid-template-columns:minmax(0,1fr);max-width:760px;padding-top:12px;border-top:2px solid var(--fg)}
 .vfeat h2{font-size:clamp(2rem,3.6vw,2.6rem)}
 .vstage{font:400 .75rem/1.5 var(--mono);color:var(--muted)}
-.vmap svg{display:block;width:100%;height:auto;border:1px solid var(--line)}
-.vmap figcaption{font:400 .74rem/1.4 var(--mono);color:var(--muted);margin-top:8px}
-.m-bg{fill:var(--panel)}
-.m-road{fill:none;stroke:var(--bg);stroke-width:9;stroke-linecap:round}
-.m-road.thin{stroke-width:4}
-.m-halo{fill:var(--accent);opacity:.12}
-.m-me{fill:var(--accent);stroke:var(--bg);stroke-width:3}
-.m-pin path{fill:var(--fg)}
-.m-pin text{fill:var(--bg);font:600 12px var(--body);text-anchor:middle}
-.m-pin.far{opacity:.45}
 .vicon{font-size:2rem;line-height:1}
 .vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:540px){.vgrid{grid-template-columns:minmax(0,1fr)}}
