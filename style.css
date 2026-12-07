@@ -185,8 +185,9 @@ main{min-height:62vh}
 @media (max-width:860px){.teasers,.tiles.three{grid-template-columns:minmax(0,1fr)}.sect{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:540px){.tiles{grid-template-columns:minmax(0,1fr)}}
 /* Ventures page */
-.vfeat{grid-template-columns:minmax(0,1fr);max-width:760px;padding-top:12px;border-top:2px solid var(--fg)}
+.vfeat{grid-template-columns:minmax(0,4fr) minmax(0,8fr);padding-top:12px;border-top:2px solid var(--fg)}
 .vfeat h2{font-size:clamp(2rem,3.6vw,2.6rem)}
+@media (max-width:860px){.vfeat{grid-template-columns:minmax(0,1fr);gap:16px}}
 .vstage{font:400 .75rem/1.5 var(--mono);color:var(--muted)}
 .vicon{font-size:2rem;line-height:1}
 .vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
